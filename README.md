@@ -33,11 +33,11 @@
 
 ## 🛠️ 安装与配置指南
 
-将 `.github/workflows/orchestrator.yml` 文件放入你仓库的 `.github/workflows/` 目录中。为了让它正常工作，你需要在 GitHub 仓库中进行以下配置：
+将 `.github/workflows/jules-auto-fix.yml` 文件放入你仓库的 `.github/workflows/` 目录中。为了让它正常工作，你需要在 GitHub 仓库中进行以下配置：
 
 ### 1. 修改文件中的自定义配置区 (env)
 
-打开 `orchestrator.yml` 文件，你可以直接修改以下顶层环境变量：
+打开 `jules-auto-fix.yml` 文件，你可以直接修改以下顶层环境变量：
 
 ```yaml
 env:
